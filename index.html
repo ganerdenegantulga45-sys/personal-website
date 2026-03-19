@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeTehDuck - Personal Website</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- CSS Link (Make sure style.css is in the same folder) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for Animated Background -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="gradient-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <a href="#" class="logo">Personal website</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-label">
+                <span class="label-dot"></span>
+                <span class="label-text">Available for work</span>
+            </div>
+            <h1 class="hero-name">
+                <span class="name-line">Elite International school</span>
+                <span class="name-line"><em>Arjun 12D</em></span>
+            </h1>
+            <p class="hero-tagline">business management/industry management</p>
+            <div class="hero-cta">
+                <a href="#work" class="btn-primary">View Work</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="section-content">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="text-large">
+                        I'm a skillful business man based in <strong>China, America</strong>, and I just want to get a lot of money without having to do much physical work.
+                    </p>
+                    <p class="text-small">
+                        With over 5 years of experience, I blend strategic thinking with business and economy to earn much money possible.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">67+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6+</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">Awards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section">
+        <div class="section-content">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Selected Work</h2>
+            </div>
+            <div class="work-list">
+                <a href="#" class="work-item">
+                    <div class="work-left">
+                        <span class="work-year">2024</span>
+                        <span class="work-number">01</span>
+                    </div>
+                    <div class="work-center">
+                        <h3 class="work-title">Project Endre</h3>
+                        <p class="work-desc">Branding, company, leadership</p>
+                    </div>
+                    <div class="work-right">
+                        <span class="work-tag">Branding</span>
+                        <div class="work-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="work-item">
+                    <div class="work-left">
+                        <span class="work-year">2026</span>
+                        <span class="work-number">02</span>
+                    </div>
+                    <div class="work-center">
+                        <h3 class="work-title">Project Beta</h3>
+                        <p class="work-desc">E-commerce platform redesign</p>
+                    </div>
+                    <div class="work-right">
+                        <span class="work-tag">Dev</span>
+                        <div class="work-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="work-item">
+                    <div class="work-left">
+                        <span class="work-year">2026</span>
+                        <span class="work-number">03</span>
+                    </div>
+                    <div class="work-center">
+                        <h3 class="work-title">Project Gamma</h3>
+                        <p class="work-desc">Mobile app for wellness</p>
+                    </div>
+                    <div class="work-right">
+                        <span class="work-tag">App</span>
+                        <div class="work-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="section-content">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Contact</h2>
+            </div>
+            <div class="contact-content">
+                <h3 class="contact-heading">Let's create something beautiful together</h3>
+                <p class="contact-text">I'm currently available for freelance work and full-time opportunities.</p>
+                <a href="mailto:hello@example.com" class="contact-email">arjunturod21@gmail.com</a>
+                <div class="contact-links">
+                    <a href="#" class="contact-link">Twitter</a>
+                    <a href="#" class="contact-link">LinkedIn</a>
+                    <a href="#" class="contact-link">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Arjun Tur-Od</p>
+        <p>Designed with care</p>
+    </footer>
+
+    <!-- JavaScript (Optional Animation) -->
+    <script>
+        (function() {
+            const canvas = document.getElementById('bg-canvas');
+            const ctx = canvas.getContext('2d');
+            let width, height;
+            let particles = [];
+
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+
+            function createParticles() {
+                particles = [];
+                for (let i = 0; i < 40; i++) {
+                    particles.push({
+                        x: Math.random() * width,
+                        y: Math.random() * height,
+                        size: Math.random() * 2,
+                        speedX: (Math.random() - 0.5) * 0.3,
+                        speedY: (Math.random() - 0.5) * 0.3,
+                        opacity: Math.random() * 0.5 + 0.1
+                    });
+                }
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                
+                particles.forEach(p => {
+                    p.x += p.speedX;
+                    p.y += p.speedY;
+                    
+                    if (p.x < 0) p.x = width;
+                    if (p.x > width) p.x = 0;
+                    if (p.y < 0) p.y = height;
+                    if (p.y > height) p.y = 0;
+                    
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(196, 167, 125, ${p.opacity})`;
+                    ctx.fill();
+                });
+                
+                requestAnimationFrame(animate);
+            }
+
+            resize();
+            createParticles();
+            animate();
+
+            window.addEventListener('resize', () => {
+                resize();
+                createParticles();
+            });
+            
+            // Scroll reveal
+            const sections = document.querySelectorAll('.section-content');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(sec => {
+                sec.style.opacity = '0';
+                sec.style.transform = 'translateY(50px)';
+                sec.style.transition = 'all 1s ease';
+                observer.observe(sec);
+            });
+        })();
+    </script>
+</body>
+</html>
